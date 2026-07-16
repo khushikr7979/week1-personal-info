@@ -22,42 +22,47 @@ The **Personal Information Manager** is a simple Python application that stores 
 ## What I Learned
 
 ### Variables
+
 - Learned how to store different types of data using variables.
 
 ### Input and Output
+
 - Learned how to collect information using `input()`.
 - Learned how to display information using `print()`.
 
 ### String Formatting
+
 - Used **f-strings** to create clean and readable output.
 
 ### Input Validation
+
 - Implemented **while loops** to prevent empty input.
 
 ### Calculations
+
 - Calculated age in months using arithmetic operators.
 
 ---
 
 ## Features
 
-- Stores personal information:
+- Stores personal information
   - Name
   - Age
   - City
   - Hobby
 
-- Accepts user input:
+- Accepts user input
   - Favorite Food
   - Favorite Color
 
-- Validates user input.
+- Validates user input
 
-- Calculates age in months.
+- Calculates age in months
 
-- Displays formatted output.
+- Displays formatted output
 
-- Includes welcome and thank you messages.
+- Includes welcome and thank you messages
 
 ---
 
@@ -65,7 +70,8 @@ The **Personal Information Manager** is a simple Python application that stores 
 
 - Python 3
 - Visual Studio Code
-- Git & GitHub
+- Git
+- GitHub
 
 ---
 
@@ -77,9 +83,8 @@ The **Personal Information Manager** is a simple Python application that stores 
 ├── README.md
 ├── test_inputs.txt
 ├── .gitignore
-└── screenshots
-    ├── output1.png
-    └── output2.png
+├── output1.png
+└── output2.png
 ```
 
 ---
@@ -88,12 +93,13 @@ The **Personal Information Manager** is a simple Python application that stores 
 
 ### Prerequisites
 
-- Python 3 installed on your computer.
-- Visual Studio Code (optional).
+- Python 3 installed on your computer
+- Visual Studio Code (optional)
 
 ### Steps
 
 1. Open Terminal or Command Prompt.
+
 2. Navigate to the project folder.
 
 ```bash
@@ -107,7 +113,9 @@ python personal_info.py
 ```
 
 4. Enter your favorite food.
+
 5. Enter your favorite color.
+
 6. View the output.
 
 ---
@@ -117,7 +125,7 @@ python personal_info.py
 - ✔ Used variables to store personal information.
 - ✔ Collected user input.
 - ✔ Used input validation with `while` loops.
-- ✔ Used comments in the code.
+- ✔ Used comments throughout the code.
 - ✔ Used f-strings for formatted output.
 - ✔ Calculated age in months.
 
@@ -210,11 +218,11 @@ The program asks the user to enter the favorite color again.
 
 ### Program Execution
 
-![Program Execution](screenshots/output1.png)
+![Program Execution](output1.png)
 
 ### Final Output
 
-![Final Output](screenshots/output2.png)
+![Final Output](output2.png)
 
 ---
 
