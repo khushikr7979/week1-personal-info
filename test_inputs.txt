@@ -1,0 +1,25 @@
+Test Case 1
+
+Favorite Food: Panipuri
+Favorite Color: Pink
+
+--------------------------------
+
+Test Case 2
+
+Favorite Food: Pizza
+Favorite Color: Blue
+
+--------------------------------
+
+Test Case 3
+
+Favorite Food:
+Output: Please enter a valid food!
+
+Favorite Food: Momos
+
+Favorite Color:
+Output: Please enter a valid color!
+
+Favorite Color: Black
